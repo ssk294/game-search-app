@@ -23,7 +23,7 @@ https://game-search-app-taupe.vercel.app/
 |---|---|---|
 | ![スタート画面](./screenshots/startpage3.png) | ![ジャンル選択画面](./screenshots/genre3.png) | ![結果画面](./screenshots/results2.png) |
 
-## ✨ 今できること（ベータ版）
+## ✨ 今できること（β版）
 
 - ページの遷移機能（ボタン押下による画面の切り替え）
 - ゲームの診断、ジャンル選択機能
