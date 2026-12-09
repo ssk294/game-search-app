@@ -166,6 +166,10 @@ export default function App() {
         fetch(apiUrlPage2),
       ]);
 
+      if(!response1.ok){
+        throw new Error("RAWGの取得に失敗しました");
+      }
+
       const apiData1 = await response1.json();
       const apiData2 = await response2.json();
 
