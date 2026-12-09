@@ -61,7 +61,7 @@ export default function App() {
 
         const today = new Date();
         const pastDate = new Date();
-        pastDate.setDate(today.getDate() - 1095);
+        pastDate.setDate(today.getDate() - 730);
         const futureDate = new Date();
         futureDate.setDate(today.getDate() + 365);
         dates = `${formatDate(pastDate)},${formatDate(futureDate)}`;
