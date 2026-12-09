@@ -43,7 +43,7 @@ export default async function handler(req: any, res: any){
         const ai = new GoogleGenAI({});
 
         const prompt = `あなたはゲーム紹介ライターです。以下の「ゲーム情報」だけを根拠に、どんなゲームかを説明してください。
-        - 全体で100文字以内、1～2文でまとめる
+        - 1～2文で短くまとめる
         - 情報に書かれていないことは書かない
         - 改行は使わない
         - 分からない部分は、無理に補わない
