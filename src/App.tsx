@@ -210,11 +210,11 @@ export default function App() {
       /* ここに追加フィルタ予定*/
       const ratedGames = sortedResults.filter((game: any) => game.rating > 0)
 
-      const topCandidates = ratedGames.slice(0, 25);
+      const topCandidates = ratedGames.slice(0, 50);
       const shuffledCandidates = [...topCandidates].sort(() => Math.random() - 0.5);
 
       if (ratedGames.length > 0){
-       const topGames = shuffledCandidates.slice(0, 30).map((game: any) => ({
+       const topGames = shuffledCandidates.slice(0, 50).map((game: any) => ({
           id: game.id,
           title: game.name,
           image: game.background_image,
