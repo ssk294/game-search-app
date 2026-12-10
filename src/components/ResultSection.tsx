@@ -62,7 +62,7 @@ interface ResultSectionProps {
                 })}
             </div>
 
-            <button className="Back-btn-to-WelcomeView" onClick={onBack}>
+            <button className="start-btn" onClick={onBack}>
                 最初からやり直す！
             </button>
 
