@@ -502,31 +502,6 @@
 
 /*FavoritePagesエリア*/
 
-.Back-btn-to-WelcomeView{
-  color: #ffffff;
-  font-family: 'BIZ+UDGothic',sans-serif;
-  font-weight: bold;
-  font-size: clamp(14px, 2.5vw,16px);
-  background-color: transparent;
-  border: 4px solid ;
-  border-color: #ffffff;
-  margin-top: 12px;
-  padding: clamp(10px, 2vw, 12px) clamp(20px, 4vw, 28px);
-  border-radius: clamp(16px, 3vw, 24px);
-  cursor: pointer;
-  transition: ease 0.3s;
-  width: max-content;
-  min-width: clamp(120px, 30vw, 160px);
-}
-
-.Back-btn-to-WelcomeView{
-  margin-bottom: 25px;
-}
-
-.Back-btn-to-WelcomeView:hover{
-  transform: scale(1.15);
-}
-
 .FavoritePages-header{
   display: flex;
   justify-content: center;
