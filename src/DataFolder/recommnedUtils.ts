@@ -10,6 +10,8 @@ const dummyFavorites: FavoriteGame[] = [
 export function analyzeFavorites() {
     const genreCounts: Record<string, number> = {}
     const tagCounts: Record<string, number> = {}
+    let topId = '';
+    let topCount = 0;
 
     for (const game of dummyFavorites) {
         for (const id of game.genreIds) {
@@ -30,7 +32,22 @@ export function analyzeFavorites() {
             }
         }
     }
+
+    for( const id in genreCounts ){
+        if (genreCounts[id] > topCount){
+            topId = id;
+            topCount =  genreCounts[id];
+        }
+    }
     console.log(genreCounts);
     console.log(tagCounts);
+    console.log(topId);
+    console.log(topCount);
+    return topId;
 }
+
+export async function fetchRecommend(){
+
+}
+
 analyzeFavorites();
