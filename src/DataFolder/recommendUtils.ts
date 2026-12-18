@@ -48,7 +48,7 @@ export function analyzeFavorites() {
 
 export async function fetchRecommend(){
     const topId = analyzeFavorites()
-    const response = await fetch(`/api/games?genres=${topId}`)
+    const response = await fetch(`/api/games?genres=${topId}&tags=&ordering=-rating&dates=&platforms=&page=1`)
 
     if(!response.ok){
         throw  new Error(`HTTP Error: ${response.status}`)
