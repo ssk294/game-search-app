@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import './index.css';
 import './App.css';
 import WelcomeView from './components/WelcomeView';
@@ -12,8 +12,13 @@ import {MOCK_GAMES} from "./DataFolder/MockGames";
 import {scoreMockGames, formatForDisplay} from "./DataFolder/mockUtils";
 import ConstellationBackground from "./components/ConstellationBackground";
 import FavoritePages, { type FavoriteGame } from './components/FavoritePages';
+import { fetchRecommend } from './DataFolder/recommendUtils';
 
 export default function App() {
+
+  useEffect(() => {
+    fetchRecommend();
+  }, []);
 
   const [showFavorites, setShowFavorites] = useState(false);
   const [favorites, setFavorites] = useState<FavoriteGame[]>(() => {
